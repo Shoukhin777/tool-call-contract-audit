@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "tool-call-contract-audit",
+  "title": "Tool Call Contract Audit",
+  "summary": "Validate a proposed structured AI tool call against explicit named tools, required arguments and exact scalar type contracts without executing anything.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py input.json",
+    "inputs": "Tool declarations with unique names and parameter maps of scalar type and required flag, plus a proposed tool name and argument object.",
+    "outputs": "Allowlisted contract match or bounded reason codes for unknown tool, missing, unexpected or mistyped arguments; no values echoed.",
+    "documentation": "README.md",
+    "limitations": "Pure structural validation only, not authorization or safe-execution certification. Does not validate argument semantics, nested objects, paths, approvals, tool identity or side effects. Execution must be separately authorized."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "ai-agents",
+    "tool-calling",
+    "contract-testing",
+    "automation",
+    "validation",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#AiAgents",
+    "#ToolCalling",
+    "#ContractTesting",
+    "#Automation",
+    "#Validation",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Validate a proposed structured AI tool call against explicit named tools, required arguments and exact scalar type contracts without executing anything. Inputs: Tool declarations with unique names and parameter maps of scalar type and required flag, plus a proposed tool name and argument object. Outputs: Allowlisted contract match or bounded reason codes for unknown tool, missing, unexpected or mistyped arguments; no values echoed. Limits: Pure structural validation only, not authorization or safe-execution certification. Does not validate argument semantics, nested objects, paths, approvals, tool identity or side effects. Execution must be separately authorized.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or standardized tool schema"
+}

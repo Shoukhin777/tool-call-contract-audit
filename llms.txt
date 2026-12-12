@@ -1,0 +1,21 @@
+# Tool Call Contract Audit
+
+> Validate a proposed structured AI tool call against explicit named tools, required arguments and exact scalar type contracts without executing anything.
+
+Created and owned by Shoukhin. MIT. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, synthetic example and limits.
+- [Metadata](project-metadata.json): Structured discovery.
+- [License](LICENSE): MIT terms.
+
+## Source and tests
+- [Implementation](tool.py)
+- [Unit tests](test_tool.py)
+
+## Automation
+- Input: Tool declarations with unique names and parameter maps of scalar type and required flag, plus a proposed tool name and argument object.
+- Output: Allowlisted contract match or bounded reason codes for unknown tool, missing, unexpected or mistyped arguments; no values echoed.
+- Example: python tool.py input.json
+- Test: python -m unittest -v
+- Limits: Pure structural validation only, not authorization or safe-execution certification. Does not validate argument semantics, nested objects, paths, approvals, tool identity or side effects. Execution must be separately authorized.
